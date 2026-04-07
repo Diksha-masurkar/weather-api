@@ -1,0 +1,7 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: weather-api-config
+  namespace: weather-api
+data:
+  MODEL_PATH: "models/weather_model.pkl"
